@@ -27,6 +27,7 @@ RUN mkdir -p "$HOME/.pi/agent" \
     && pi install npm:@upstash/context7-pi \
     && pi install git:github.com/qunm00/pi-skills \
     && pi install npm:pi-ask-user-questions \
+    && pi install npm:pi-ollama \
     && pi install git:github.com/obra/superpowers \
     && pi install git:github.com/AminBlg/SimpleEnglish \
     && pi install npm:@plannotator/pi-extension \

@@ -14,6 +14,7 @@ Built on Docker's own `docker/sandbox-templates:shell-docker` base.
 - [`pi-subagents`](https://github.com/tintinweb/pi-subagents) extension installed globally
 - [`pi-skills`](https://github.com/qunm00/pi-skills) extension installed globally
 - [`pi-ask-user-questions`](https://github.com/qunm00/pi-ask-user-questions) extension installed globally
+- [`pi-ollama`](https://github.com/CaptCanadaMan/pi-ollama): native Ollama provider. It reads `OLLAMA_HOST` and registers the models on that server.
 
 ## To be included
 
