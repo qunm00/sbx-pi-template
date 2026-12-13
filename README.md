@@ -15,6 +15,7 @@ Built on Docker's own `docker/sandbox-templates:shell-docker` base.
 - [`pi-skills`](https://github.com/qunm00/pi-skills) extension installed globally
 - [`pi-ask-user-questions`](https://github.com/qunm00/pi-ask-user-questions) extension installed globally
 - [`pi-ollama`](https://github.com/CaptCanadaMan/pi-ollama): native Ollama provider. It reads `OLLAMA_HOST` and registers the models on that server.
+- [`pi-deepseek-search`](https://github.com/bxff/pi-deepseek-search): `web_search` and `web_fetch` tools over DeepSeek's Search and Fetch APIs. It reads `DEEPSEEK_API_KEY`, or the DeepSeek key from `/login`, and works with any active model. Each successful call costs 0.75 USD per 1,000 requests, and the tool footer shows an estimate.
 
 ## To be included
 

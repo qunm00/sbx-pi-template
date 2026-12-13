@@ -21,13 +21,17 @@ RUN mkdir -p "$HOME/.npm-global" \
     && npm install -g --ignore-scripts @earendil-works/pi-coding-agent
 ENV PATH="/home/agent/.npm-global/bin:${PATH}"
 
-# Install pi extensions and skills (git-based)
+# Install pi extensions and skills (git-based). pi-deepseek-search gives the
+# agent web_search and web_fetch through DeepSeek's Search and Fetch APIs. It
+# needs no key of its own: it reads DEEPSEEK_API_KEY, and the kit binds that
+# key to api.deepseek.com.
 RUN mkdir -p "$HOME/.pi/agent" \
     && pi install git:github.com/qunm00/pi-continual-learning \
     && pi install npm:@upstash/context7-pi \
     && pi install git:github.com/qunm00/pi-skills \
     && pi install npm:pi-ask-user-questions \
     && pi install npm:pi-ollama \
+    && pi install npm:pi-deepseek-search \
     && pi install git:github.com/obra/superpowers \
     && pi install git:github.com/AminBlg/SimpleEnglish \
     && pi install npm:@plannotator/pi-extension \
